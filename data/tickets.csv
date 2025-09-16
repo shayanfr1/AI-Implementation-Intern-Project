@@ -1,0 +1,6 @@
+ticket_id,subject,body,priority,tier
+1001,Refund for double charge,"Hi team, I was charged twice on my last invoice. Can you refund the extra amount? My account email is user@example.com.",high,Tier 2
+1002,Installer fails on macOS,"The desktop installer fails during setup on macOS 14. I get an unknown error and the wizard exits.",medium,Tier 1
+1003,Crash after update,"After updating to 2.1.0, the app crashes when I click 'Export'. It shows an exception message.",high,Tier 2
+1004,Feature request: SSO support,"We'd love support for SAML SSO. Is this on the roadmap?",low,Tier 1
+1005,Unable to login,"I'm locked out after enabling 2FA. My authenticator codes aren't working.",medium,Tier 1
